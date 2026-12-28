@@ -4,22 +4,21 @@
 
 ## 페이지
 
-| 분야 | 페이지 | 사례 |
+| 구분 | 페이지 | 사례 |
 | --- | --- | --- |
-| 웹 도구 서비스 | `projects/worklazy.html` | Worklazy Tools — 웹 도구, 배포·사용성 개선, 브라우저 파일 처리 |
-| 문서·파일 자동화 사례 | `projects/automation.html` | Word Compare, ExcelMerger, PETI, fines의 개발 배경·업무 적용·성과 |
-| 공시와 거래 일정 | `projects/data-tools.html` | FolioTrace, Market Calendar — 공시와 거래소 공지 수집 |
-| 앱·웹 데이터 서비스 | `projects/safetyreport.html` | 안전신문고 앱·공유 데이터·커뮤니티 지도·크롬 확장 |
-| 외부 API·실시간 연동 | `projects/api-integration.html` | MyTradingDesk, Backtest |
-| 회원·대출 관리 시트 | `projects/spreadsheets.html` | 열 이름으로 자료 찾기, 별도 파일 연결, 회원·대출·투자 내역 확인 |
+| 실무 도구 | `projects/worklazy.html` | Worklazy Tools — 구 Word Compare·ExcelMerger 웹 전환, 문서 비교 화면·결과물 4종 |
+| 실무 도구 | `projects/fines.html` | fines — 금감원 보고서 자동 작성기 (1시간 → 5분) |
+| 실무 도구 | `projects/peti.html` | PETI — 공직윤리 TXT 일괄 병합·엑셀 변환기 |
+| 실무 도구 | `projects/spreadsheets.html` | 회원·대출 관리 시트 — 열 이름으로 자료 찾기, 별도 원장 연결, 회원·대출·투자 현황 |
+| 개인 서비스 | `projects/safetyreport.html` | 나만의 안전신문고 — 앱·공유 데이터·커뮤니티 지도·크롬 확장 |
+| 개인 서비스 | `projects/api-integration.html` | MyTradingDesk · Backtest — 웹 트레이딩 시스템과 과거 데이터 전략 검증 |
+| 개인 서비스 | `projects/data-tools.html` | FolioTrace · Market Calendar — DART 공시 보유 추적과 거래소 일정 달력 |
 
-`index.html`은 대표 프로젝트 6개, 작업 분야와 전체 프로젝트 목록, `career.html`은 금융 준법·품질관리 경력과 업무 중 만들어 쓴 도구를 담았습니다. `projects/fines.html`에는 금감원 보고서 자동 작성기를, `projects/peti.html`에는 공직윤리 TXT 일괄 변환기를 따로 정리했습니다. 기술 구성은 개발 언어, 라이브러리, 저장소, 입출력 형식, 외부 API, 실행·배포 환경을 구분합니다.
+`index.html`은 **실무에서 만든 도구 4개(2×2)**, **개인 개발·운영 서비스 3개**, 그리고 7개 프로젝트 요약표로 구성했습니다. `career.html`은 금융 준법·품질관리 경력과 업무 중 만들어 쓴 도구를 담았습니다. 기존 `projects/automation.html`은 하위 호환을 위한 리다이렉트 페이지로만 유지하며, Word Compare·ExcelMerger의 기원과 저장소 정보는 `projects/worklazy.html`에 통합했습니다.
 
 HTML·CSS·JavaScript로 구성했습니다. 설치·빌드 과정과 서버 프로그램은 없습니다. 이미지 확대 보기 외의 본문·이동 기능은 JavaScript 없이도 동작합니다.
 
-대표 프로젝트는 Worklazy Tools, 나만의 안전신문고, fines, PETI, FolioTrace, 회원·대출 관리 시트 순서로 표시합니다.
-
-각 상세 페이지에는 개발 배경, 실제 업무·개인 사용 사례와 성과를 정리했습니다. fines의 보고서 작성 1시간 → 5분, PETI의 수십~수백 개 TXT 처리, 관리 시트의 전산 화면 설계 활용 등 핵심 결과는 상단과 홈 카드에 표시합니다. MyTradingDesk 페이지는 실제 WTS 화면 5장과 구현 경험, 별도의 Backtest 설명을 담았습니다.
+각 상세 페이지에는 개발 배경, 실제 업무·개인 사용 사례와 성과를 정리했습니다. fines의 보고서 작성 1시간 → 5분, PETI의 수십~수백 개 TXT 처리, 관리 시트의 전산 화면 설계 활용 등 핵심 결과는 상단과 홈 카드에 표시합니다. MyTradingDesk 페이지는 실제 WTS 화면과 구현 경험, 별도의 Backtest 설명을 담았습니다.
 
 안전신문고의 커뮤니티 지도·통계와 참여자 랭킹은 나란히 배치하고, Chrome 확장 화면은 그 아래 전체 폭으로 표시합니다. 긴 화면은 같은 높이의 미리보기를 제공하고 클릭하면 전체 화면으로 확대합니다.
 

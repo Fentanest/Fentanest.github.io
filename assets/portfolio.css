@@ -38,6 +38,9 @@
 .overview-section-heading h2{font-size:30px}
 .overview-section-heading>.text-link{font-size:11px;white-space:nowrap}
 .selected-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.selected-projects.three-up{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.selected-projects.three-up .project-card-image{height:235px}
+.selected-projects.three-up .project-card h3{font-size:23px}
 .project-card{min-width:0;border:1px solid var(--line);background:#fff;overflow:hidden;border-radius:4px}
 .project-card>a{display:flex;flex-direction:column;height:100%}
 .project-card>a:hover h3{color:var(--orange)}
@@ -86,7 +89,7 @@
 .project-use-note{font-size:13px;line-height:1.9;color:#52646c;margin-top:22px;max-width:850px}
 .project-use-note a{text-decoration:underline;text-underline-offset:4px}
 .tech-spec code{font-size:inherit}
-@media(max-width:1000px){.project-card-image{height:245px}.selected-projects{gap:24px}.project-card-copy{padding:22px}.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-career{gap:40px}}
+@media(max-width:1000px){.project-card-image{height:245px}.selected-projects{gap:24px}.selected-projects.three-up{grid-template-columns:1fr}.selected-projects.three-up .project-card-image{height:245px}.selected-projects.three-up .project-card h3{font-size:25px}.project-card-copy{padding:22px}.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-career{gap:40px}}
 @media(max-width:700px){
  .overview-hero{padding-top:32px;padding-bottom:36px}.overview-hero>.eyebrow{font-size:9px;margin-bottom:22px}.overview-hero h1{font-size:clamp(31px,7.4vw,45px);line-height:1.42}.overview-intro{font-size:13px;line-height:1.95;margin-top:21px}.overview-intro br{display:none}.overview-actions{gap:10px;margin-top:22px}.outline-button{font-size:11px;min-width:0;flex:1;gap:12px;padding:10px 14px}
  .overview-section{padding-block:36px;scroll-margin-top:25px}.overview-section-heading{margin-bottom:23px;gap:12px}.overview-section-heading h2{font-size:25px}.overview-section-heading .eyebrow{font-size:9px;margin-bottom:10px}.overview-section-heading>.text-link{font-size:10px;gap:8px}
