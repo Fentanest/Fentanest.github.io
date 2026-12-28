@@ -53,7 +53,7 @@ HTML·CSS·JavaScript로 구성했습니다. 설치·빌드 과정과 서버 프
 
 ## 반영한 화면
 
-Worklazy Tools 공개 화면 3장, FolioTrace·Market Calendar 실제 서비스 화면 각 2장, Word Compare 결과, 안전신문고 앱 공개 화면 2장, 커뮤니티 지도와 크롬 확장 합성 화면을 반영했습니다. 실무 대시보드는 조회·집계 화면 5장에 열 참조표와 별도 원천 문서 연결 화면 2장을 추가했습니다. 개인·회사 식별정보와 문서 주소는 가리거나 예시로 바꿨습니다.
+Worklazy Tools 공개 화면 3장과 문서 비교 화면·결과물 4장, FolioTrace·Market Calendar 실제 서비스 화면 각 2장, 안전신문고 앱 공개 화면 2장, 커뮤니티 지도와 크롬 확장 합성 화면을 반영했습니다. 실무 대시보드는 조회·집계 화면 5장에 열 참조표와 별도 원천 문서 연결 화면 2장을 추가했습니다. 개인·회사 식별정보와 문서 주소는 가리거나 예시로 바꿨습니다.
 
 대시보드는 열 이름을 기준으로 참조표를 만들고 MATCH·ADDRESS·SUBSTITUTE·INDIRECT로 원천자료의 열 순서와 양식 변경에 대응하는 구조입니다. Google Sheets 화면의 IMPORTRANGE·ARRAYFORMULA는 별도 원천 문서 연결과 배열 처리로 구분해 설명합니다.
 

@@ -45,14 +45,6 @@ Fentanest가 제공한 실제 화면의 통계창, 차량별 조회창, 주소�
 
 개별 이미지는 보관하며, 현재 페이지에는 위 합성본을 표시합니다.
 
-## Word Compare 결과
-
-파일: `assets/word-compare-report.png`
-
-https://github.com/Fentanest/Word-Compare/blob/112b5f565140460fddded350711858006cadd0f5/example2.png
-
-Word Compare · 변경사항 보고서
-
 ## Worklazy Tools 홈페이지
 
 파일: `assets/worklazy-home.png`
@@ -76,6 +68,17 @@ https://github.com/Fentanest/WorklazyTools/blob/16e52d3b7f7cf278de23514643740699
 https://github.com/Fentanest/WorklazyTools/blob/16e52d3b7f7cf278de23514643740699a3ed9364/tests/visual-baselines/document-generator-empty__initial__ko__light__desktop.png
 
 워드 양식과 목록 데이터를 연결하는 시작 화면입니다.
+
+## Worklazy Tools 문서 비교
+
+Fentanest가 2026-12-28에 제공한 전환사채 변경계약서 예시 문서 비교 화면과 결과물 4장입니다.
+
+| 파일 | 화면 |
+| --- | --- |
+| `assets/worklazy-document-compare-diff.png` | 웹 문서 비교 · 변경 항목 보기 (표·본문 수정 내역과 메모) |
+| `assets/worklazy-document-compare-side-by-side.jpg` | 웹 문서 비교 · 원문 페이지 나란히 보기 (수정 전·후 번호 대조) |
+| `assets/worklazy-document-compare-tracked.png` | 결과물 · Word 변경 추적 문서 (`변경추적.docx`) |
+| `assets/worklazy-document-compare-report.png` | 결과물 · 엑셀 비교 보고서 (`비교보고서.xlsx`) |
 
 ## FolioTrace
 
